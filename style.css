@@ -1,0 +1,144 @@
+/* ==========================================
+   1. Typographie & Bases
+   ========================================== */
+body {
+  font-family: 'Overpass', sans-serif;
+  color: #404042;
+  font-size: 18px;
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-family: 'Chivo', sans-serif;
+  color: #404042;
+}
+
+p {
+  color: #404042;
+  opacity: 0.7;
+}
+
+/* ==========================================
+   2. Structure du Conteneur
+   ========================================== */
+.container {
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* ==========================================
+   3. Composant Bannière
+   ========================================== */
+.banner {
+  background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/background.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 150px 0;
+  text-align: center;
+}
+
+.banner h1 {
+  color: white;
+  font-size: 45px;
+  margin: 0 0 16px 0;
+}
+
+.banner p {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+/* ==========================================
+   4. Composant Bouton
+   ========================================== */
+.button-blue {
+  background-color: #1A48E3;
+  color: white;
+  padding: 16px 48px;
+  border-radius: 4px;
+  display: inline-block;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.button-blue:hover {
+  background-color: #0D1EC6;
+  color: white;
+}
+
+/* ==========================================
+   5. Grille CSS (Cards) & Design des Cartes
+   ========================================== */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr; /* Par défaut sur mobile : 1 colonne */
+  grid-gap: 16px;
+  margin-top: 30px;
+}
+
+.card-white {
+  background: white;
+  box-shadow: 0 0 16px rgba(0,0,0,0.1);
+  border-radius: 4px;
+  text-align: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.card-white img {
+  width: 100%;
+  max-width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.card-white h3 {
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+/* ==========================================
+   6. Composant Pied de page (Footer)
+   ========================================== */
+.footer {
+  background: #404042;
+  text-align: center;
+  padding: 24px 0;
+  margin-top: 60px;
+}
+
+.footer p {
+  color: white;
+  margin: 0;
+  opacity: 1;
+}
+
+/* ==========================================
+   7. Media Queries (Responsive Design)
+   ========================================== */
+
+/* Gestion des largeurs du conteneur selon l'écran */
+@media (min-width: 500px) {
+  .container {
+    width: 400px;
+  }
+}
+
+@media (min-width: 800px) {
+  .container {
+    width: 600px;
+  }
+  .cards {
+    grid-template-columns: 1fr 1fr 1fr; /* Passage à 3 colonnes sur tablette/ordinateur */
+  }
+}
+
+@media (min-width: 1000px) {
+  .container {
+    width: 800px;
+  }
+}/* Write some CSS below */
